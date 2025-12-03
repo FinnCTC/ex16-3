@@ -1,0 +1,11 @@
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\bin\Debug\net7.0\ValidationLib.deps.json
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\bin\Debug\net7.0\ValidationLib.dll
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\bin\Debug\net7.0\ValidationLib.pdb
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ValidationLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ValidationLib.AssemblyInfoInputs.cache
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ValidationLib.AssemblyInfo.cs
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ValidationLib.csproj.CoreCompileInputs.cache
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ValidationLib.dll
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\refint\ValidationLib.dll
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ValidationLib.pdb
+C:\Users\FMayberry1s\Downloads\Ex16-2 ValidationLib-20251201T195859Z-1-001\Ex16-2 ValidationLib\ValidationLib\obj\Debug\net7.0\ref\ValidationLib.dll

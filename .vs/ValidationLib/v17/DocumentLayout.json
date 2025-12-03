@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|c:\\users\\fmayberry1s\\downloads\\ex16-2 validationlib-20251201t195859z-1-001\\ex16-2 validationlib\\vallibtest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|solutionrelative:vallibtest\\test1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|c:\\users\\fmayberry1s\\downloads\\ex16-2 validationlib-20251201t195859z-1-001\\ex16-2 validationlib\\vallibtest\\usings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|solutionrelative:vallibtest\\usings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|c:\\users\\fmayberry1s\\downloads\\ex16-2 validationlib-20251201t195859z-1-001\\ex16-2 validationlib\\vallibtest\\vallibtest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|solutionrelative:vallibtest\\vallibtest.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|c:\\users\\fmayberry1s\\downloads\\ex16-2 validationlib-20251201t195859z-1-001\\ex16-2 validationlib\\vallibtest\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E805E5-3E36-495A-B617-C2D9FCCD4124}|ValLibTest\\ValLibTest.csproj|solutionrelative:vallibtest\\mstestsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ValLibTest.csproj",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\ValLibTest.csproj",
+              "RelativeDocumentMoniker": "ValLibTest\\ValLibTest.csproj",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\ValLibTest.csproj",
+              "RelativeToolTip": "ValLibTest\\ValLibTest.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-01T20:22:26.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usings.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\Usings.cs",
+              "RelativeDocumentMoniker": "ValLibTest\\Usings.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\Usings.cs",
+              "RelativeToolTip": "ValLibTest\\Usings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:22:02.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MSTestSettings.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\MSTestSettings.cs",
+              "RelativeDocumentMoniker": "ValLibTest\\MSTestSettings.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\MSTestSettings.cs",
+              "RelativeToolTip": "ValLibTest\\MSTestSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:21:34.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Test1.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\Test1.cs",
+              "RelativeDocumentMoniker": "ValLibTest\\Test1.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Downloads\\Ex16-2 ValidationLib-20251201T195859Z-1-001\\Ex16-2 ValidationLib\\ValLibTest\\Test1.cs",
+              "RelativeToolTip": "ValLibTest\\Test1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T20:21:29.095Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
